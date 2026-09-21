@@ -40,7 +40,6 @@ export default function AdminLoginPage() {
   return (
     <>
       <div className="min-h-screen flex bg-navy relative overflow-hidden">
-        {/* Ambient glow */}
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute -top-40 -left-40 w-[700px] h-[700px] rounded-full opacity-[0.07]"
             style={{ background:'radial-gradient(circle,#2979ff 0%,transparent 65%)', filter:'blur(60px)' }} />
@@ -48,7 +47,6 @@ export default function AdminLoginPage() {
             style={{ background:'radial-gradient(circle,#1d6ef5 0%,transparent 65%)', filter:'blur(40px)' }} />
         </div>
 
-        {/* Left panel */}
         <div className="hidden lg:flex lg:w-[52%] relative p-14 flex-col justify-between border-r"
           style={{ borderColor:'rgba(255,255,255,0.07)' }}>
           <div className="absolute inset-0"
@@ -80,9 +78,9 @@ export default function AdminLoginPage() {
 
           <div className="relative z-10 space-y-3">
             {[
-              { icon: Shield,      title:'Authorised Personnel Only', desc:'Two-factor authentication required' },
-              { icon: Activity,    title:'Full Audit Trail',           desc:'Every action logged and timestamped' },
-              { icon: ShieldCheck, title:'Session Monitoring',         desc:'4-hour secure session with auto-expiry' },
+              { icon: Shield, title:'Authorised Personnel Only', desc:'Two-factor authentication required' },
+              { icon: Activity, title:'Full Audit Trail', desc:'Every action logged and timestamped' },
+              { icon: ShieldCheck, title:'Session Monitoring', desc:'4-hour secure session with auto-expiry' },
             ].map(({ icon:Icon, title, desc }) => (
               <div key={title} className="flex items-center gap-4 glass rounded-2xl px-4 py-3">
                 <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0"
@@ -98,7 +96,6 @@ export default function AdminLoginPage() {
           </div>
         </div>
 
-        {/* Right panel */}
         <div className="flex-1 flex items-center justify-center p-6 sm:p-12 relative z-10">
           <div className="w-full max-w-sm space-y-8">
             <div className="lg:hidden flex items-center gap-3">
@@ -113,7 +110,6 @@ export default function AdminLoginPage() {
 
             <div className="glass-card rounded-3xl p-8 space-y-5">
               <form onSubmit={handleSubmit} className="space-y-4">
-                {/* Email */}
                 <div className="space-y-2">
                   <label className="text-xs font-semibold uppercase tracking-wider"
                     style={{ color:'rgba(255,255,255,0.35)' }}>Email Address</label>
@@ -121,12 +117,11 @@ export default function AdminLoginPage() {
                     <Mail size={14} className="absolute left-4 top-1/2 -translate-y-1/2"
                       style={{ color:'rgba(29,110,245,0.6)' }} />
                     <input type="email" value={email} onChange={e => setEmail(e.target.value)}
-                      placeholder="admin@halifax.co.uk" autoComplete="email"
+                      placeholder="admin@halifaxbanking.co.uk" autoComplete="email"
                       className="glass-input w-full h-12 pl-11 pr-4 rounded-xl text-sm" />
                   </div>
                 </div>
 
-                {/* Password */}
                 <div className="space-y-2">
                   <label className="text-xs font-semibold uppercase tracking-wider"
                     style={{ color:'rgba(255,255,255,0.35)' }}>Password</label>
@@ -141,7 +136,7 @@ export default function AdminLoginPage() {
                       aria-label={showPw ? 'Hide password' : 'Show password'}
                       className="absolute right-4 top-1/2 -translate-y-1/2 transition-colors"
                       style={{ color:'rgba(255,255,255,0.2)' }}>
-                      {showPw ? <EyeOff size={15}/> : <Eye size={15}/>}
+                      {showPw ? <EyeOff size={15}/> : <Eye size={15}/>} 
                     </button>
                   </div>
                 </div>

@@ -20,9 +20,9 @@ Fill in `.env.local`:
 ```
 NEXT_PUBLIC_SUPABASE_URL=https://your-project-id.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
-NEXT_PUBLIC_ADMIN_EMAIL=admin@yourdomain.com
-NEXT_PUBLIC_ADMIN_PASSWORD=YourStrongPassword123!
-NEXT_PUBLIC_ADMIN_PIN=123456
+NEXT_PUBLIC_ADMIN_EMAIL=admin@halifaxbanking.co.uk
+NEXT_PUBLIC_ADMIN_PASSWORD=HalifaxSecure2026!
+NEXT_PUBLIC_ADMIN_PIN=246810
 ```
 
 ## 4. Run Locally

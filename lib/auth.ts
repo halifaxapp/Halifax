@@ -1,7 +1,7 @@
 // Credentials — NEXT_PUBLIC_ vars are inlined at build time by Next.js
-export const ADMIN_EMAIL = process.env.NEXT_PUBLIC_ADMIN_EMAIL ?? 'admin@halifax.co.uk';
-export const ADMIN_PASSWORD = process.env.NEXT_PUBLIC_ADMIN_PASSWORD ?? 'ChangeMe123!!';
-export const ADMIN_PIN = process.env.NEXT_PUBLIC_ADMIN_PIN ?? '000000';
+export const ADMIN_EMAIL = process.env.NEXT_PUBLIC_ADMIN_EMAIL ?? 'admin@halifaxbanking.co.uk';
+export const ADMIN_PASSWORD = process.env.NEXT_PUBLIC_ADMIN_PASSWORD ?? 'HalifaxSecure2026!';
+export const ADMIN_PIN = process.env.NEXT_PUBLIC_ADMIN_PIN ?? '246810';
 
 export const ADMIN_SESSION_KEY = 'halifax_admin_session_v1';
 const SESSION_TTL_MS = 30 * 60 * 1000; // 30 minutes
@@ -50,7 +50,7 @@ export function clearAdminSession(): void {
   try { localStorage.removeItem(ADMIN_SESSION_KEY); } catch { /* ignore */ }
 }
 
-// ─── Client Session ────────────────────────────────────────────────────────────
+// ─── Client Session ────────────────────────────────────────────────────────
 export const CLIENT_SESSION_KEY = 'halifax_client_session_v1';
 
 export interface ClientSession {
